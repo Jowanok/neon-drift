@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Drift</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Main Menu Popup -->
+  <div id="menu" class="modal">
+    <div class="modal-content">
+      <h1 class="title">NEON DRIFT</h1>
+      <h4 class="subtitle">by AJONG POGI</h4>
+
+      <div class="menu-controls">
+        <div class="control-group">
+          <label for="difficulty">Difficulty</label>
+          <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="normal" selected>Normal</option>
+            <option value="hard">Hard</option>
+          </select>
+        </div>
+        <button id="play-btn" class="primary-btn">Start Game</button>
+        <button id="music-toggle" class="secondary-btn">Music: ON</button>
+      </div>
+
+      <div class="leaderboard">
+        <h3>Leaderboard</h3>
+        <ul id="leaderboard"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- HUD -->
+  <div id="hud" class="hidden">
+    <div id="score">Score: 0</div>
+    <div id="lives">Lives: ❤️❤️❤️</div>
+    <div id="msg" class="hidden"></div>
+  </div>
+
+  <canvas id="gameCanvas"></canvas>
+
+  <!-- Mobile Controls -->
+  <div id="mobile-controls" class="hidden">
+    <button id="left-btn" class="mobile-btn">◀</button>
+    <button id="right-btn" class="mobile-btn">▶</button>
+  </div>
+
+  <!-- Game Over Popup -->
+  <div id="game-over-panel" class="modal hidden">
+    <div class="modal-content">
+      <h2>Game Over</h2>
+      <div id="gameover-leader"></div>
+      <div class="game-over-buttons">
+        <button id="retry-btn" class="primary-btn">Retry</button>
+        <button id="menu-btn" class="secondary-btn">Main Menu</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
